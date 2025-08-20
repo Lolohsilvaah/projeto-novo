@@ -1,0 +1,7 @@
+.style {
+    cursor: pointer;
+    font-size: 2rem;
+    color: #e63946 ;
+    color: #999;
+    transition: color 0.3s ease;
+}
